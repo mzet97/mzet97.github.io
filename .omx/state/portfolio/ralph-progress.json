@@ -1,0 +1,12 @@
+{
+  "score": 96,
+  "verdict": "pass",
+  "category_match": true,
+  "differences": [],
+  "suggestions": [],
+  "reasoning": "O cartão do EChamado mantém o alinhamento com os projetos vizinhos no desktop e exibe o texto, as quatro tecnologias e o link sem cortes em 390 px.",
+  "iteration": 4,
+  "threshold": 90,
+  "passed": true,
+  "next_actions": []
+}

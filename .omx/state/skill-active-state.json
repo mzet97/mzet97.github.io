@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "active": false,
+  "current_phase": "concluído",
+  "iteration": 4,
+  "task_description": "Substituir o e-Estoque por um projeto com evidência de arquitetura aplicada",
+  "skill": "visual-verdict",
+  "keyword": "",
+  "phase": "",
+  "activated_at": "",
+  "updated_at": "",
+  "active_skills": [
+    {
+      "skill": "visual-verdict",
+      "active": true
+    }
+  ],
+  "completed_at": "2026-12-12T20:48:50.259Z",
+  "score": 96
+}
