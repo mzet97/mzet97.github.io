@@ -1,0 +1,12 @@
+{
+  "score": 96,
+  "verdict": "pass",
+  "category_match": true,
+  "differences": [],
+  "suggestions": [],
+  "reasoning": "A apresentação ocupa quatro linhas e as competências aparecem por área. As experiências, os projetos e a formação estão íntegros em duas páginas, com datas alinhadas e links distintos.",
+  "iteration": 3,
+  "threshold": 90,
+  "passed": true,
+  "next_actions": []
+}

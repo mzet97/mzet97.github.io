@@ -8,3 +8,9 @@
 {"timestamp":"2026-12-12T20:47:32.193Z","type":"auto_nudge_skipped","reason":"unmanaged_session"}
 {"timestamp":"2026-12-12T20:49:04.051Z","type":"tmux_hook","mode":null,"reason":"invalid_config","turn_id":"01a26c01-cef7-7321-99e0-3cbd2dc4dd05","thread_id":"01a26bdf-088f-7510-8343-4e32683744af","target":null,"dry_run":false,"sent":false,"event":"injection_skipped"}
 {"timestamp":"2026-12-12T20:49:04.284Z","type":"auto_nudge_skipped","reason":"unmanaged_session"}
+{"timestamp":"2026-12-12T20:57:27.462Z","type":"tmux_hook","mode":null,"reason":"invalid_config","turn_id":"01a26c0b-0c2e-7603-97a0-c1d89f43e581","thread_id":"01a26c0b-08fd-78e3-841c-efd8195d517b","target":null,"dry_run":false,"sent":false,"event":"injection_skipped"}
+{"timestamp":"2026-12-12T20:57:27.692Z","type":"auto_nudge_skipped","reason":"unmanaged_session"}
+{"timestamp":"2026-12-12T21:05:32.478Z","type":"tmux_hook","mode":null,"reason":"invalid_config","turn_id":"01a26c0a-c0bc-7de3-90d0-95d5eab2214b","thread_id":"01a26bdf-088f-7510-8343-4e32683744af","target":null,"dry_run":false,"sent":false,"event":"injection_skipped"}
+{"timestamp":"2026-12-12T21:05:32.721Z","type":"auto_nudge_skipped","reason":"unmanaged_session"}
+{"timestamp":"2026-12-12T21:07:23.616Z","type":"tmux_hook","mode":null,"reason":"invalid_config","turn_id":"01a26c14-7106-73c3-98d0-5f3e51af8b34","thread_id":"01a26c0b-08fd-78e3-841c-efd8195d517b","target":null,"dry_run":false,"sent":false,"event":"injection_skipped"}
+{"timestamp":"2026-12-12T21:07:23.823Z","type":"auto_nudge_skipped","reason":"unmanaged_session"}

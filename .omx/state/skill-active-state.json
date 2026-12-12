@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "active": false,
-  "current_phase": "concluído",
-  "iteration": 4,
-  "task_description": "Substituir o e-Estoque por um projeto com evidência de arquitetura aplicada",
+  "active": true,
+  "current_phase": "atualização do conteúdo",
+  "iteration": 5,
+  "task_description": "Alinhar o portfólio ao CV de Matheus e corrigir o término do projeto no BMG.",
   "skill": "visual-verdict",
   "keyword": "",
   "phase": "",
